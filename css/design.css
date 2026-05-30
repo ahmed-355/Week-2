@@ -1,0 +1,360 @@
+*
+{
+    font-family: "Google Sans", Roboto, arial, sans-serif;
+}
+.container
+{
+    width: 80%;
+    padding:0 10%;
+}
+.clear-fix
+{
+    clear: both;
+}
+p
+{
+    font-size: 14px;
+    color: #636670;
+    line-height: 24px;
+}
+#header
+{
+    padding: 15vh 0 10vh 0;
+    overflow: auto;
+    background-color: #FBFCFC;
+}
+#header .container div
+{
+    float: left;
+    width: 45%;
+}
+#header .description h1
+{
+    font-size: 70px;
+    color: #101828;
+    margin: 0 auto;
+}
+#header .description button
+{
+    font-size: 17px;
+    padding: 20px 30px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    font-weight: 200;
+}
+#header .description .start-btn
+{
+    background-color: #000000;
+    color: white;
+    margin-right: 15px;
+}
+#header .description .info-btn
+{
+    background-color: transparent;
+}
+#header .header-img
+{
+    padding: 2% 0 0 10%;
+}
+#header .header-img img
+{
+    width: 60%;
+    border-radius: 10px;
+}
+
+#features
+{
+    padding: 5vh 0;
+}
+#features .category, 
+#member-comment .customer-comments,
+#register-form .personal-data
+{
+    text-align: center;
+    overflow: auto;
+}
+#features .category h2, 
+#member-comment .customer-comments h2,
+#register-form .personal-data h2
+{
+    color: #313131;
+    font-size: 40px;
+    margin-bottom: 0;
+    text-align: center;
+}
+#features .category .feature-description, 
+#member-comment .customer-comments .comment-description,
+#register-form .personal-data .form-description
+{
+    text-align: center;
+    width: 50%;
+    margin-left: 25%;
+    margin-bottom: 3%;
+}
+#features .category div, 
+#member-comment .customer-comments .first-comment, 
+#member-comment .customer-comments .second-comment,
+#member-comment .customer-comments .last-comment
+{
+    width: 27.5%;
+    float: left;
+    margin-right: 2.5%;
+    padding: 2%;
+    border-radius: 10px;
+}
+#features .category .equipment,
+#member-comment .customer-comments .first-comment
+{
+    background-color: #DBEAFE;
+    border: 1px solid #dbeafe;
+}
+#features .category .trainers,
+#member-comment .customer-comments .second-comment
+{
+    background-color: #D0FAE5;
+    border: 1px solid #D0FAE5;
+}
+#features .category .horus,
+#member-comment .customer-comments .last-comment
+{
+    margin-right: 0;
+    background-color: #F3E8FE;
+    border: 1px solid #F3E8FE;
+}
+#features .category img
+{
+    width: 15%;
+}
+#features .category h4
+{
+    font-size: 20px;
+    margin-bottom: 0;
+}
+#features .feature-items
+{
+    overflow: auto;
+    padding-top: 25px;
+}
+#features .feature-items div,
+#member-comment .customer-comments .data div
+{
+    float: left;
+}
+#features .feature-items .feature-img
+{
+    width: 55%;
+    margin-right: 5%;
+}
+#features .feature-items .feature-img img
+{
+    width: 100%;
+    border-radius: 10px;
+}
+#features .feature-items .more-info h3
+{
+    font-size: 30px;
+    margin-top: 0;
+    color: #101828;
+}
+#features .feature-items .more-info ul,
+#member-comment .numbers ul
+{
+    list-style: none;
+    padding: 0;
+}
+#features .feature-items .more-info ul li
+{
+    border-left: 5px solid #000;
+    padding-left: 10px;
+    margin-bottom: 10%;
+}
+#features .feature-items .more-info ul li h4
+{
+    color: #182F4A;
+    font-size: 20px;
+    font-weight: 300;
+    margin: 0;
+}
+#features .feature-items .more-info ul li p
+{
+    margin-top: 3%;
+}
+
+#member-comment
+{
+    background-color: #F9FAFB;
+    padding: 5vh 0 8vh 0;
+    margin-top: 5vh;
+}
+
+
+#member-comment .customer-comments .data img
+{
+    width: 50px;
+    border-radius: 50%;
+}
+#member-comment .customer-comments .data .data-details h4,
+#member-comment .customer-comments .data .data-details p
+{
+    text-align: left;
+    margin: 5px 0 0 0;
+    padding-left: 15px;
+}
+#member-comment .customer-comments .comment
+{
+    text-align: left;
+}
+#member-comment .numbers
+{
+    background-color: #F1F5F9;
+    padding: 2% 7%;
+    border-radius: 15px;
+    margin-top: 5%;
+}
+#member-comment .numbers ul li
+{
+    text-align: center;
+    display: inline-block;
+    margin-right: 20.5%;
+}
+#member-comment .numbers ul .access-hours
+{
+    margin-right: 0;
+}
+#member-comment .numbers ul li p
+{
+    color: #000;
+    font-size: 20px;
+    font-weight: 900;
+}
+#member-comment .numbers ul li p span
+{
+    color: #6C7888;
+    font-size: 14px;
+    font-weight: 400;
+}
+#register-form .personal-data form label
+{
+    display: inline-block;
+    font-size: 14px;
+    color: #737A87;
+    margin-bottom: 5px;
+}
+#register-form .personal-data form
+{
+    text-align: left;
+    background-color: #F9FAFB;
+    width: 60%;
+    margin-left: 18%;
+    border-radius: 10px;
+    padding: 2%;
+}
+#register-form .personal-data form .name .fname,
+#register-form .personal-data form .name .lname
+{
+    width: 48%;
+    float: left;
+}
+#register-form .personal-data form .name .lname
+{
+    margin-left: 4%;
+}
+#register-form .personal-data form input,
+#register-form .personal-data form select,
+#register-form .personal-data form button,
+#register-form .personal-data form textarea
+{
+    width: 100%;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    background-color: #F9FAFB;
+    margin-bottom: 25px;   
+}
+#register-form .personal-data form textarea
+{
+    height: 100px;
+}
+#register-form .personal-data form button
+{
+    font-size: 17px;
+    font-weight: 400;
+    background-color: #000000;
+    color: white;
+}
+#register-form .personal-data form p
+{
+    text-align: center;
+}
+
+#footer
+{
+    background-color: #111829;
+    overflow: auto;
+}
+#footer .info div
+{
+    width: 33.33%;
+    float: left;
+    box-sizing: border-box;
+    padding: 2% 3% 2% 0;
+    
+}
+#footer .info div h4
+{
+    color: #ffffff;
+    font-size: 20px;
+    margin-bottom: 0px;
+}
+#footer .info div h5
+{
+    color: #ffffff;
+    font-size: 14px;
+    margin-bottom: 0px;
+}
+#footer .info .contact-info p
+{
+    margin-top: 0;
+}
+#footer .info div ul
+{
+    list-style: none;
+    padding: 0;
+}
+#footer .info div ul li
+{
+    color: #ffffff;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+#footer .info .social-media ul li
+{
+    display: inline-block;
+    margin-right: 10px;
+    color: #636670;
+}
+#footer .info .links ul li a
+{
+    color: #636670;
+    text-decoration: none;
+}
+#footer .copyright div
+{
+    float: left;
+    width: 50%;
+}
+#footer .copyright .legal ul
+{
+    float: right;
+}
+#footer .copyright .legal ul li
+{
+    color: #636670;
+    display: inline-block;
+    margin-left: 20px;
+}
+#footer hr
+{
+    border: 1px solid #636670;
+    margin: 20px 0;
+}
